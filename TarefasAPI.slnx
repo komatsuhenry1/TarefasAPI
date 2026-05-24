@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TarefasAPI.Application/TarefasAPI.Application.csproj" />
+  <Project Path="TarefasAPI.Domain/TarefasAPI.Domain.csproj" />
+  <Project Path="TarefasAPI.Infraestructure/TarefasAPI.Infraestructure.csproj" />
+  <Project Path="TarefasAPI/TarefasAPI.csproj" />
+</Solution>
