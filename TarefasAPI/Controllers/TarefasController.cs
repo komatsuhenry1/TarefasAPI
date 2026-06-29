@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using TarefasAPI.Application.DTOs;
 using TarefasAPI.Application.Services;
 using TarefasAPI.Application.Services.Interfaces;
@@ -39,6 +40,7 @@ public class TarefasController : ControllerBase
     }
 
     [HttpGet]
+    [Authorize]
     public async Task<IActionResult> GetAllTarefas()
     {
         var tarefas = await _tarefaService.GetAll();

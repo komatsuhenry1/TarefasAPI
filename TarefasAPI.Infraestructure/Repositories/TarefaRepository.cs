@@ -40,6 +40,7 @@ namespace TarefasAPI.Infraestructure.Repositories
         public async Task UpdateAsync(Tarefa tarefa)
         {
             _context.Tarefas.Update(tarefa);
+            await _context.SaveChangesAsync();
         }
 
         public async Task DeleteAsync(Guid id)
